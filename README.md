@@ -1,16 +1,173 @@
-## Hi there 👋
+<!-- ✨ 顶部横幅：想换颜色/文字直接改 assets/banner.svg -->
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="zcs44944 banner" />
+</p>
 
+<!-- ✨ 打字机文字：改 lines= 后面的内容即可（多行用 ; 分隔，中文建议做 URL 编码） -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Comic+Neue&weight=600&size=22&pause=900&color=FE428E&background=141321&center=true&vCenter=true&width=560&height=64&lines=%F0%9F%8C%B8%20%E4%BD%A0%E5%A5%BD%E5%91%80%EF%BC%8C%E6%88%91%E6%98%AF%E6%98%9F%E6%BE%88%EF%BC%8C%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%E4%B8%BB%E9%A1%B5%EF%BD%9E%3B%F0%9F%92%BB%20%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91%E8%80%85%EF%BC%9AVue%203%20%C2%B7%20Spring%20Boot%20%C2%B7%20uni-app%3B%F0%9F%8F%83%20%E7%88%B1%E8%B7%91%E6%AD%A5%20/%20%F0%9F%8E%AE%20%E7%88%B1%E6%89%93%E6%B8%B8%E6%88%8F%20/%20%F0%9F%92%95%20%E5%B0%8F%E5%BE%90%E5%90%8C%E5%AD%A6%3B%F0%9F%9A%80%20%E7%9B%AE%E6%A0%87%E6%98%AF%E6%88%90%E4%B8%BA%E7%8B%AC%E5%BD%93%E4%B8%80%E9%9D%A2%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85%EF%BC%81" alt="typing" />
+</p>
+
+<!-- ✨ 顶部小徽章 -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=zcs44944&label=%E8%AE%BF%E5%AE%A2&color=fe428e&style=for-the-badge" alt="visitors" />
+  <img src="https://img.shields.io/github/followers/zcs44944?label=%E5%85%B3%E6%B3%A8%E8%80%85&style=for-the-badge&color=9d7bea&labelColor=141321" alt="followers" />
+  <img src="https://img.shields.io/badge/%E8%BA%AB%E4%BB%BD-%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91%E8%80%85-2ec4b6?style=for-the-badge&labelColor=141321" alt="identity" />
+  <img src="https://img.shields.io/badge/%F0%9F%93%8D-%E6%B1%9F%E8%A5%BF%C2%B7%E5%8D%97%E6%98%8C-fe428e?style=for-the-badge&labelColor=141321" alt="location" />
+</p>
+
+---
+
+<h2 align="center">🌸 About Me</h2>
+
+<img align="right" width="160" src="https://github.com/zcs44944.png" alt="avatar" />
+
+- 🎀 **昵称**：星澈（GitHub ID：zcs44944）
+- 🎓 **身份**：全栈开发者，前端 / 后端 / 多端都能顶上
+- 📍 **坐标**：江西 · 南昌
+- 🌱 **正在学**：Vue 3 全家桶 · Spring Boot 后端 · uni-app 多端开发
+- 🧩 **折腾过**：可视化大屏、GIS 地图、物联网平台（工作项目，只列方向）
+- 🏃 **日常**：跑步、打游戏、看番，还有陪小徐同学
+- 🎯 **小目标**：把学到的都写成项目，点亮一整年的贡献格子
+- 💬 **座右铭**：「先把 bug 写出来，再把它修好。」
+
+<br clear="right" />
+
+<details>
+<summary>✨ 点开看看我的属性面板</summary>
+
+<br />
+
+| 属性 | 数值 |
+| :--- | :--- |
+| 💕 对小徐同学的喜欢 | ██████████ 1000% |
+| 🏃 跑步续航 | ████████░░ 80% |
+| 🎮 游戏手速 | ███████░░░ 70% |
+| 💻 代码战斗力 | ██████░░░░ 60% |
+| 🧋 奶茶 / 咖啡依赖 | █████████░ 90% |
+| 🐛 写 Bug 速度 | ██████████ 100% |
+| 🔧 修 Bug 速度 | ████░░░░░░ 40% |
+| 🔥 想变强的决心 | ██████████ 100% |
+
+</details>
+
+<h2 align="center">🛠️ Tech Stack</h2>
+
+<!-- ✨ 下面按「语言 / 前端 / 后端 / 工具」分组，没用过的直接删掉那一行；想加新徽章去 https://shields.io 生成同款格式 -->
+<p align="center">
+  <b>💻 语言</b><br /><br />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="javascript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="typescript" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="java" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="html5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="css3" />
+</p>
+
+<p align="center">
+  <b>🎨 前端</b><br /><br />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="vue" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="vite" />
+  <img src="https://img.shields.io/badge/Pinia-FFD859?style=for-the-badge&logo=pinia&logoColor=141321" alt="pinia" />
+  <img src="https://img.shields.io/badge/Element%20Plus-409EFF?style=for-the-badge&logo=element&logoColor=white" alt="element plus" />
+  <img src="https://img.shields.io/badge/Ant%20Design%20Vue-0170FE?style=for-the-badge&logo=antdesign&logoColor=white" alt="ant design vue" />
+  <img src="https://img.shields.io/badge/ECharts-E43961?style=for-the-badge&logo=apacheecharts&logoColor=white" alt="echarts" />
+  <img src="https://img.shields.io/badge/uni--app-2B9939?style=for-the-badge" alt="uni-app" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="three.js" />
+  <img src="https://img.shields.io/badge/Cesium-5B9BD5?style=for-the-badge&logo=cesium&logoColor=white" alt="cesium" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="tailwind css" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=141321" alt="react" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="next.js" />
+</p>
+
+<p align="center">
+  <b>⚙️ 后端 & 数据</b><br /><br />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="spring boot" />
+  <img src="https://img.shields.io/badge/MyBatis--Plus-B8312E?style=for-the-badge" alt="mybatis-plus" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="mysql" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="redis" />
+  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="mqtt" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="maven" />
+</p>
+
+<p align="center">
+  <b>🧰 工具</b><br /><br />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" />
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="gitlab" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="jenkins" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="linux" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="nginx" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="vscode" />
+  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="idea" />
+</p>
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=zcs44944&show_icons=true&theme=radical&hide_border=true&locale=cn&rank_icon=github" alt="GitHub stats" />
+</p>
+
+<p align="center">
+  <img height="180em" src="https://streak-stats.demolab.com?user=zcs44944&background=141321&border=2B2440&stroke=2B2440&ring=FE428E&fire=F8D847&currStreakNum=A9FEF7&currStreakLabel=FE428E&sideNums=A9FEF7&sideLabels=A9FEF7&dates=8A7F9E&title=A9FEF7&locale=zh" alt="GitHub streak" />
+</p>
+
+<!-- ✨ 常用语言占比：等有了公开仓库后再取消下面这段的注释（去掉两边的箭头符号） -->
 <!--
-**zcs44944/zcs44944** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zcs44944&layout=compact&theme=radical&hide_border=true&locale=cn&langs_count=8" alt="Top langs" />
+</p>
 -->
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=zcs44944&theme=radical&column=6&margin-w=8&margin-h=8" alt="GitHub trophies" />
+</p>
+
+<h2 align="center">🚀 Projects</h2>
+
+<!-- ✨ 工作情况说明：工作项目涉密，只写方向不写名字和链接；以后有自己的开源仓库再往下面加行即可 -->
+<p align="center">
+  <sub>🔒 下面的内容都来自日常工作项目，出于保密只写方向与用到的技术，不放项目名和链接 🙈</sub>
+</p>
+
+| 🌸 方向 | ✨ 在做什么（模糊化描述） | 🛠 技术栈 |
+| :---: | :--- | :---: |
+| 🧩 全栈业务平台 | 面向政企场景的 Web 管理系统，多角色权限、复杂表单表格、数据看板都写过 | `Vue 3` `Element Plus` `Spring Boot` `MySQL` |
+| 🖥️ 可视化大屏 | 把业务数据搬上大屏，图表联动、地图打点、3D 场景都有涉及 | `ECharts` `Three.js` `Cesium` |
+| 📱 多端应用 | 一套代码同时发布到小程序、H5 和 App | `uni-app` `Vue 3` `Pinia` |
+| 🔌 物联网平台 | 设备接入、实时消息上报、远程监控与数据展示 | `Spring Boot` `MQTT` `Redis` |
+
+<h2 align="center">🐍 Contribution Snake</h2>
+
+<!-- ✨ 由 .github/workflows/snake.yml 自动生成，首次需要在 Actions 里运行一次 snake 工作流 -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zcs44944/zcs44944/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zcs44944/zcs44944/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/zcs44944/zcs44944/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+<h2 align="center">📫 Contact Me</h2>
+
+<!-- ✨ 想加微信 / 博客 / CSDN / 掘金 / B站，照下面格式复制一行改文字和链接即可 -->
+<p align="center">
+  <a href="mailto:2459884069@qq.com">
+    <img src="https://img.shields.io/badge/QQ%E9%82%AE%E7%AE%B1-2459884069%40qq.com-fe428e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=141321" alt="email" />
+  </a>
+  <a href="https://github.com/zcs44944">
+    <img src="https://img.shields.io/badge/GitHub-zcs44944-9d7bea?style=for-the-badge&logo=github&logoColor=white&labelColor=141321" alt="github" />
+  </a>
+  <a href="https://github.com/zcs44944/zcs44944/issues">
+    <img src="https://img.shields.io/badge/%E7%95%99%E8%A8%80-Issues-2ec4b6?style=for-the-badge&logo=github&logoColor=white&labelColor=141321" alt="issues" />
+  </a>
+</p>
+
+<p align="center">
+  <i>⭐ 既然都看到这儿了，不如点个 Star 再走呗～</i>
+</p>
+
+<h3 align="center">✨ Thanks for visiting! ✨</h3>
+
+<!-- ✨ 底部波浪 -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FE428E,50:A9FEF7,100:F8D847&height=110&section=footer" width="100%" alt="footer" />
