@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="460" viewBox="0 0 460 460" fill="none" role="img" aria-label="buy me a coffee illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="460" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F1A22"/>
+      <stop offset="0.55" stop-color="#132230"/>
+      <stop offset="1" stop-color="#1C2C3A"/>
+    </linearGradient>
+    <radialGradient id="glowO" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 380) rotate(-40) scale(320 230)">
+      <stop offset="0" stop-color="#FF5E1A" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#FF5E1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(400 40) rotate(140) scale(280 220)">
+      <stop offset="0" stop-color="#29E0FF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#29E0FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cupGrad" x1="150" y1="206" x2="300" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF8A1F"/>
+      <stop offset="1" stop-color="#FF5E1A"/>
+    </linearGradient>
+    <linearGradient id="coinGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#FFB01F"/>
+    </linearGradient>
+    <clipPath id="card">
+      <rect width="460" height="460" rx="34"/>
+    </clipPath>
+    <clipPath id="cupClip">
+      <path d="M146 206 H314 L298 306 Q293 332 264 332 H196 Q167 332 162 306 Z"/>
+    </clipPath>
+    <filter id="soft" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <style>
+    .steam { animation: steam 3s ease-in-out infinite; }
+    @keyframes steam { 0% { transform: translateY(4px); opacity: .15; } 50% { transform: translateY(-6px); opacity: .8; } 100% { transform: translateY(4px); opacity: .15; } }
+    .tw { animation: tw 2.6s ease-in-out infinite; }
+    @keyframes tw { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="460" height="460" fill="url(#bg)"/>
+    <rect width="460" height="460" fill="url(#glowO)"/>
+    <rect width="460" height="460" fill="url(#glowC)"/>
+
+    <!-- 斜线纹理 -->
+    <g stroke="#FFFFFF" stroke-opacity="0.03" stroke-width="2">
+      <path d="M-30 140 L 120 -10"/><path d="M-30 220 L 200 -10"/><path d="M300 470 L 470 300"/><path d="M360 470 L 470 360"/>
+    </g>
+
+    <!-- 顶部小字 -->
+    <text x="230" y="64" text-anchor="middle" font-family="'Consolas','SFMono-Regular',monospace" font-size="16" font-weight="700" letter-spacing="5" fill="#FFC53D">BUY ME A COFFEE</text>
+    <line x1="146" y1="82" x2="314" y2="82" stroke="#FFC53D" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="4 8"/>
+
+    <!-- 蒸汽 -->
+    <g stroke="#F8FAFC" stroke-width="7" stroke-linecap="round" fill="none">
+      <path class="steam" d="M196 174 C184 156 208 146 196 126"/>
+      <path class="steam" style="animation-delay:-1s" d="M232 166 C220 148 244 138 232 116"/>
+      <path class="steam" style="animation-delay:-2s" d="M268 174 C256 156 280 146 268 128"/>
+    </g>
+
+    <!-- 阴影 & 碟子 -->
+    <ellipse cx="230" cy="358" rx="170" ry="20" fill="#000000" opacity="0.35" filter="url(#soft)"/>
+    <ellipse cx="230" cy="342" rx="152" ry="24" fill="#22394A"/>
+    <ellipse cx="230" cy="336" rx="152" ry="24" fill="#2C4A5E"/>
+    <ellipse cx="230" cy="334" rx="112" ry="15" fill="#16283A"/>
+
+    <!-- 杯柄 -->
+    <path d="M314 236 C376 228 384 298 318 300" stroke="#FF5E1A" stroke-width="19" stroke-linecap="round" fill="none"/>
+    <path d="M314 236 C376 228 384 298 318 300" stroke="#FF8A1F" stroke-width="7" stroke-linecap="round" fill="none" opacity="0.8"/>
+
+    <!-- 杯身 -->
+    <path d="M146 206 H314 L298 306 Q293 332 264 332 H196 Q167 332 162 306 Z" fill="url(#cupGrad)"/>
+    <g clip-path="url(#cupClip)">
+      <rect x="140" y="268" width="180" height="20" fill="#FFC53D" opacity="0.9"/>
+      <rect x="140" y="288" width="180" height="6" fill="#D4FF3F" opacity="0.75"/>
+      <ellipse cx="168" cy="230" rx="10" ry="42" fill="#FFFFFF" opacity="0.18" transform="rotate(12 168 230)"/>
+    </g>
+
+    <!-- 杯口 + 咖啡 -->
+    <ellipse cx="230" cy="206" rx="86" ry="20" fill="#FFC53D"/>
+    <ellipse cx="230" cy="207" rx="74" ry="15" fill="#8A4B22"/>
+    <ellipse cx="230" cy="205" rx="56" ry="10" fill="#B36A35"/>
+    <!-- 拉花爱心 -->
+    <path d="M230 199 C222 191 206 197 212 207 C216 214 226 219 230 223 C234 219 244 214 248 207 C254 197 238 191 230 199 Z" fill="#FFE9C7"/>
+
+    <!-- 杯身高光 -->
+    <path d="M172 222 L180 300" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- 金币 -->
+    <g>
+      <circle cx="352" cy="378" r="23" fill="url(#coinGrad)" stroke="#FFE08A" stroke-width="3"/>
+      <circle cx="352" cy="378" r="15" fill="none" stroke="#C97A12" stroke-width="2.5" opacity="0.7"/>
+      <path d="M347 371 L357 371 M352 371 L352 386 M346 378 H358 M347 386 H357" stroke="#B86A0C" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="386" cy="352" r="15" fill="url(#coinGrad)" stroke="#FFE08A" stroke-width="2.5"/>
+      <circle cx="386" cy="352" r="9" fill="none" stroke="#C97A12" stroke-width="2" opacity="0.7"/>
+    </g>
+
+    <!-- 闪光 -->
+    <g fill="#D4FF3F">
+      <g class="tw"><path d="M96 132 L99 141 L108 144 L99 147 L96 156 L93 147 L84 144 L93 141 Z"/></g>
+      <g class="tw" style="animation-delay:-1.2s"><path d="M376 128 L378 134 L384 136 L378 138 L376 144 L374 138 L368 136 L374 134 Z" fill="#29E0FF"/></g>
+    </g>
+    <g fill="#FFC53D">
+      <g class="tw" style="animation-delay:-.6s"><circle cx="118" cy="236" r="4"/></g>
+      <g class="tw" style="animation-delay:-1.8s"><circle cx="396" cy="236" r="4"/></g>
+      <g class="tw" style="animation-delay:-.9s"><circle cx="90" cy="320" r="3"/></g>
+    </g>
+  </g>
+</svg>

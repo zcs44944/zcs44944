@@ -64,6 +64,11 @@
   <rect width="1200" height="360" fill="url(#glowOrange)"/>
   <rect width="1200" height="360" fill="url(#glowCyan)"/>
 
+  <!-- 球场光束 & 顶部柔光 -->
+  <path d="M0 0 L150 0 L520 360 L200 360 Z" fill="#29E0FF" opacity="0.05"/>
+  <path d="M1050 0 L1200 0 L930 360 L640 360 Z" fill="#FF5E1A" opacity="0.06"/>
+  <ellipse cx="600" cy="-50" rx="430" ry="170" fill="#FFFFFF" opacity="0.06" filter="url(#soft)"/>
+
   <!-- 左上角标语 -->
   <g transform="translate(56 26)">
     <rect width="162" height="30" rx="15" fill="#FF5E1A" fill-opacity="0.12" stroke="#FF5E1A" stroke-opacity="0.55"/>

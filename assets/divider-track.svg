@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="44" viewBox="0 0 1000 44" fill="none" role="img" aria-label="track divider">
+  <defs>
+    <linearGradient id="g" x1="120" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF5E1A"/>
+      <stop offset="0.5" stop-color="#FFC53D"/>
+      <stop offset="1" stop-color="#29E0FF"/>
+    </linearGradient>
+    <pattern id="ck" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#0E1116"/>
+      <rect width="8" height="8" fill="#F8FAFC"/>
+      <rect x="8" y="8" width="8" height="8" fill="#F8FAFC"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-200%" width="160%" height="500%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+  <style>
+    .flow { animation: flow 1.8s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -56; } }
+    .flow2 { animation: flow2 2.6s linear infinite; }
+    @keyframes flow2 { to { stroke-dashoffset: 56; } }
+  </style>
+
+  <!-- 左旗 -->
+  <g transform="translate(46 11)">
+    <rect x="-4" y="-4" width="76" height="30" rx="6" fill="#0E1116" fill-opacity="0.9"/>
+    <rect width="68" height="22" fill="url(#ck)"/>
+  </g>
+  <!-- 右旗 -->
+  <g transform="translate(886 11)">
+    <rect x="-4" y="-4" width="76" height="30" rx="6" fill="#0E1116" fill-opacity="0.9"/>
+    <rect width="68" height="22" fill="url(#ck)"/>
+  </g>
+
+  <!-- 三条跑道虚线 -->
+  <line class="flow" x1="150" y1="13" x2="466" y2="13" stroke="url(#g)" stroke-width="2.5" stroke-dasharray="22 12" stroke-linecap="round" opacity="0.55"/>
+  <line class="flow2" x1="150" y1="22" x2="466" y2="22" stroke="url(#g)" stroke-width="3" stroke-dasharray="30 14" stroke-linecap="round" opacity="0.95"/>
+  <line class="flow" x1="150" y1="31" x2="466" y2="31" stroke="url(#g)" stroke-width="2.5" stroke-dasharray="18 16" stroke-linecap="round" opacity="0.55"/>
+  <line class="flow2" x1="534" y1="13" x2="850" y2="13" stroke="url(#g)" stroke-width="2.5" stroke-dasharray="22 12" stroke-linecap="round" opacity="0.55"/>
+  <line class="flow" x1="534" y1="22" x2="850" y2="22" stroke="url(#g)" stroke-width="3" stroke-dasharray="30 14" stroke-linecap="round" opacity="0.95"/>
+  <line class="flow2" x1="534" y1="31" x2="850" y2="31" stroke="url(#g)" stroke-width="2.5" stroke-dasharray="18 16" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- 中间徽章：闪电 -->
+  <g transform="translate(500 22)">
+    <circle r="19" fill="#0E1116" opacity="0.6" filter="url(#glow)"/>
+    <circle r="18" fill="#0E1116" stroke="#FF5E1A" stroke-width="2.5"/>
+    <path d="M2 -11 L-7 2 L-1 2 L-3 11 L7 -3 L1 -3 Z" fill="#FFC53D"/>
+  </g>
+</svg>

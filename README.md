@@ -1,7 +1,7 @@
 <!-- ⚡ 运动风主页：主色 橙 #FF5E1A / 琥珀 #FFC53D / 荧光绿 #D4FF3F / 电光青 #29E0FF，底色 #0E1116；想换配色全局替换即可 -->
-<!-- ✨ 顶部横幅：想换颜色/文字直接改 assets/banner.svg -->
+<!-- ✨ 顶部横幅：想换颜色/文字直接改 assets/banner-sport.svg -->
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="zcs44944 banner" />
+  <img src="./assets/banner-sport.svg" width="100%" alt="zcs44944 banner" />
 </p>
 
 <!-- ✨ 打字机文字：改 lines= 后面的内容即可（多行用 ; 分隔，中文建议做 URL 编码） -->
@@ -51,6 +51,11 @@
 | 🔥 想变强的决心 | ██████████ 100% |
 
 </details>
+
+<!-- ⚡ 装饰分隔：跑道虚线 + 格子旗 -->
+<p align="center">
+  <img src="./assets/divider-track.svg" width="100%" alt="track divider" />
+</p>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
@@ -103,6 +108,11 @@
   <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="idea" />
 </p>
 
+<!-- ⚡ 插图：夜跑赛道 -->
+<p align="center">
+  <img src="./assets/illus-run.svg" width="100%" alt="night run" />
+</p>
+
 <h2 align="center">📊 GitHub Stats</h2>
 
 <!-- ✨ 数据卡片统一用运动风配色：底 #0E1116 / 主色橙 #FF5E1A / 琥珀 #FFC53D / 电光青 #29E0FF -->
@@ -123,6 +133,11 @@
 
 <p align="center">
   <img src="https://github-trophies.vercel.app/?username=zcs44944&theme=juicyfresh&column=6&margin-w=8&margin-h=8" alt="GitHub trophies" />
+</p>
+
+<!-- ⚡ 装饰分隔：心跳配速线 -->
+<p align="center">
+  <img src="./assets/divider-ecg.svg" width="100%" alt="heartbeat divider" />
 </p>
 
 <h2 align="center">🚀 Projects</h2>
@@ -163,6 +178,23 @@
   <a href="https://github.com/zcs44944/zcs44944/issues">
     <img src="https://img.shields.io/badge/%E7%95%99%E8%A8%80-Issues-16a34a?style=for-the-badge&logo=github&logoColor=white&labelColor=0e1116" alt="issues" />
   </a>
+</p>
+
+<h2 align="center">☕ Support Me</h2>
+
+<!-- ⚡ 赞赏码：assets/reward-code.png 可以换成新的截图，高度 height 随意调 -->
+<p align="center">
+  <i>代码不易，如果这个主页或我的分享帮到了你，欢迎请我喝杯咖啡、给我加个油 ⚡</i>
+</p>
+
+<p align="center">
+  <img src="./assets/illus-coffee.svg" height="220" alt="buy me a coffee" />
+  &nbsp;&nbsp;
+  <img src="./assets/reward-code.png" height="220" alt="微信赞赏码" />
+</p>
+
+<p align="center">
+  <sub>📱 微信扫一扫 · 金额随意 · 感谢每一份支持 💛</sub>
 </p>
 
 <p align="center">

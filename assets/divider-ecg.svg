@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="56" viewBox="0 0 1000 56" fill="none" role="img" aria-label="heartbeat divider">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF5E1A"/>
+      <stop offset="0.5" stop-color="#FFC53D"/>
+      <stop offset="1" stop-color="#29E0FF"/>
+    </linearGradient>
+    <filter id="glow" x="-10%" y="-120%" width="120%" height="340%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+  <style>
+    .ecg { stroke-dasharray: 54 1350; animation: ecg 3.8s linear infinite; }
+    @keyframes ecg { from { stroke-dashoffset: 80; } to { stroke-dashoffset: -1320; } }
+  </style>
+
+  <path d="M0 32 H92 l10 -22 l8 34 l10 -44 l8 28 l6 4 H452 l10 -22 l8 34 l10 -44 l8 28 l6 4 H912 l10 -22 l8 34 l10 -44 l8 28 l6 4 H1000"
+        stroke="url(#g)" stroke-width="6" opacity="0.35" filter="url(#glow)" fill="none" stroke-linejoin="round"/>
+  <path d="M0 32 H92 l10 -22 l8 34 l10 -44 l8 28 l6 4 H452 l10 -22 l8 34 l10 -44 l8 28 l6 4 H912 l10 -22 l8 34 l10 -44 l8 28 l6 4 H1000"
+        stroke="url(#g)" stroke-width="2.2" opacity="0.9" fill="none" stroke-linejoin="round"/>
+  <path class="ecg" d="M0 32 H92 l10 -22 l8 34 l10 -44 l8 28 l6 4 H452 l10 -22 l8 34 l10 -44 l8 28 l6 4 H912 l10 -22 l8 34 l10 -44 l8 28 l6 4 H1000"
+        stroke="#D4FF3F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
