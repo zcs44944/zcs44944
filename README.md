@@ -154,6 +154,22 @@
 | 📱 多端应用 | 一套代码同时发布到小程序、H5 和 App | `uni-app` `Vue 3` `Pinia` |
 | 🔌 物联网平台 | 设备接入、实时消息上报、远程监控与数据展示 | `Spring Boot` `MQTT` `Redis` |
 
+<h3 align="center">🎒 校园练习项目（早期课程设计 / 毕设存档）</h3>
+
+<!-- ✨ 在校期间的老项目，仓库里都有完整 README 和运行步骤 -->
+<p align="center">
+  <sub>在校期间写的几个老项目，技术栈偏传统，已整理代码并补全运行说明，欢迎参考～</sub>
+</p>
+
+| 🌸 项目 | ✨ 简介 | 🛠 技术栈 |
+| :---: | :--- | :---: |
+| [📚 bookstore-ssm](https://github.com/zcs44944/bookstore-ssm) | 网上书店：前后台、购物车、订单、支付宝沙箱、邮件激活 | `SSM` `JSP` `MySQL` |
+| [🍪 cookieshop-servlet](https://github.com/zcs44944/cookieshop-servlet) | 网上蛋糕商城：Servlet + JSP 原生 Java Web，前后台完整 | `Servlet` `JSP` `DBUtils` |
+| [🏠 huji-household-ssm](https://github.com/zcs44944/huji-household-ssm) | 户籍管理系统：户籍 / 迁入 / 迁出 / 反馈 / 公告管理 | `SSM` `JSP` `MySQL` |
+| [🧋 naichadian-ssm](https://github.com/zcs44944/naichadian-ssm) | 云音韵茶线上奶茶销售管理系统（小组项目） | `SSM` `JSP` `MySQL` |
+| [🛒 shop-ssm](https://github.com/zcs44944/shop-ssm) | 奶茶饮品商城：前台购物 + 后台管理 | `SSM` `JSP` `MySQL` |
+| [🎓 travel-system-springboot](https://github.com/zcs44944/travel-system-springboot) | 基于 Spring Boot + Vue 的旅游系统（毕业设计） | `Spring Boot` `Vue` `MyBatis-Plus` |
+
 <h2 align="center">🐍 Contribution Snake</h2>
 
 <!-- ✨ 由 .github/workflows/snake.yml 自动生成，首次需要在 Actions 里运行一次 snake 工作流 -->
