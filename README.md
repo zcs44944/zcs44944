@@ -1,3 +1,4 @@
+<!-- ⚡ 运动风主页：主色 橙 #FF5E1A / 琥珀 #FFC53D / 荧光绿 #D4FF3F / 电光青 #29E0FF，底色 #0E1116；想换配色全局替换即可 -->
 <!-- ✨ 顶部横幅：想换颜色/文字直接改 assets/banner.svg -->
 <p align="center">
   <img src="./assets/banner.svg" width="100%" alt="zcs44944 banner" />
@@ -5,46 +6,46 @@
 
 <!-- ✨ 打字机文字：改 lines= 后面的内容即可（多行用 ; 分隔，中文建议做 URL 编码） -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Comic+Neue&weight=600&size=22&pause=900&color=FE428E&background=141321&center=true&vCenter=true&width=560&height=64&lines=%F0%9F%8C%B8%20%E4%BD%A0%E5%A5%BD%E5%91%80%EF%BC%8C%E6%88%91%E6%98%AF%E6%98%9F%E6%BE%88%EF%BC%8C%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%E4%B8%BB%E9%A1%B5%EF%BD%9E%3B%F0%9F%92%BB%20%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91%E8%80%85%EF%BC%9AVue%203%20%C2%B7%20Spring%20Boot%20%C2%B7%20uni-app%3B%F0%9F%8F%83%20%E7%88%B1%E8%B7%91%E6%AD%A5%20/%20%F0%9F%8E%AE%20%E7%88%B1%E6%89%93%E6%B8%B8%E6%88%8F%20/%20%F0%9F%92%95%20%E5%B0%8F%E5%BE%90%E5%90%8C%E5%AD%A6%3B%F0%9F%9A%80%20%E7%9B%AE%E6%A0%87%E6%98%AF%E6%88%90%E4%B8%BA%E7%8B%AC%E5%BD%93%E4%B8%80%E9%9D%A2%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85%EF%BC%81" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Oswald&weight=600&size=23&pause=900&color=FF8A1F&background=0E1116&center=true&vCenter=true&width=600&height=64&lines=%F0%9F%8F%83%20%E5%8F%AA%E8%A6%81%E8%B7%91%E5%BE%97%E5%A4%9F%E5%BF%AB%EF%BC%8Cbug%20%E5%B0%B1%E8%BF%BD%E4%B8%8D%E4%B8%8A%E6%88%91%3B%F0%9F%92%BB%20%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91%E8%80%85%EF%BC%9AVue%203%20%C2%B7%20Spring%20Boot%20%C2%B7%20uni-app%3B%F0%9F%93%9A%20%E9%98%85%E8%AF%BB%20/%20%F0%9F%8F%83%20%E8%B7%91%E6%AD%A5%20/%20%F0%9F%8E%AE%20%E6%B8%B8%E6%88%8F%EF%BC%8C%E4%B8%80%E4%B8%AA%E9%83%BD%E4%B8%8D%E8%83%BD%E5%B0%91%3B%F0%9F%9A%80%20Keep%20running%2C%20keep%20coding%21" alt="typing" />
 </p>
 
 <!-- ✨ 顶部小徽章 -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=zcs44944&label=%E8%AE%BF%E5%AE%A2&color=fe428e&style=for-the-badge" alt="visitors" />
-  <img src="https://img.shields.io/github/followers/zcs44944?label=%E5%85%B3%E6%B3%A8%E8%80%85&style=for-the-badge&color=9d7bea&labelColor=141321" alt="followers" />
-  <img src="https://img.shields.io/badge/%E8%BA%AB%E4%BB%BD-%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91%E8%80%85-2ec4b6?style=for-the-badge&labelColor=141321" alt="identity" />
-  <img src="https://img.shields.io/badge/%F0%9F%93%8D-%E6%B1%9F%E8%A5%BF%C2%B7%E5%8D%97%E6%98%8C-fe428e?style=for-the-badge&labelColor=141321" alt="location" />
+  <img src="https://hits.sh/github.com/zcs44944.svg?label=%E8%AE%BF%E5%AE%A2&color=ff5e1a&labelColor=0e1116&style=for-the-badge" alt="visitors" />
+  <img src="https://img.shields.io/github/followers/zcs44944?label=%E5%85%B3%E6%B3%A8%E8%80%85&style=for-the-badge&color=0ea5e9&labelColor=0e1116" alt="followers" />
+  <img src="https://img.shields.io/badge/%E8%BA%AB%E4%BB%BD-%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91%E8%80%85-16a34a?style=for-the-badge&labelColor=0e1116" alt="identity" />
+  <img src="https://img.shields.io/badge/%F0%9F%93%8D-%E6%B1%9F%E8%A5%BF%C2%B7%E5%8D%97%E6%98%8C-d97706?style=for-the-badge&labelColor=0e1116" alt="location" />
 </p>
 
 ---
 
-<h2 align="center">🌸 About Me</h2>
+<h2 align="center">⚡ About Me</h2>
 
 <img align="right" width="160" src="https://github.com/zcs44944.png" alt="avatar" />
 
-- 🎀 **昵称**：星澈（GitHub ID：zcs44944）
+- 🎽 **昵称**：安城（GitHub ID：zcs44944）
 - 🎓 **身份**：全栈开发者，前端 / 后端 / 多端都能顶上
 - 📍 **坐标**：江西 · 南昌
 - 🌱 **正在学**：Vue 3 全家桶 · Spring Boot 后端 · uni-app 多端开发
 - 🧩 **折腾过**：可视化大屏、GIS 地图、物联网平台（工作项目，只列方向）
-- 🏃 **日常**：跑步、打游戏、看番，还有陪小徐同学
+- 🏃 **日常**：跑步、阅读、打游戏，还有陪小徐同学
 - 🎯 **小目标**：把学到的都写成项目，点亮一整年的贡献格子
-- 💬 **座右铭**：「先把 bug 写出来，再把它修好。」
+- 💬 **座右铭**：「要么跑起来，要么写下去。」
 
 <br clear="right" />
 
 <details>
-<summary>✨ 点开看看我的属性面板</summary>
+<summary>⚡ 点开看看我的属性面板</summary>
 
 <br />
 
 | 属性 | 数值 |
 | :--- | :--- |
 | 💕 对小徐同学的喜欢 | ██████████ 1000% |
-| 🏃 跑步续航 | ████████░░ 80% |
+| 🏃 跑步续航 | █████████░ 90% |
+| 📚 阅读专注度 | ████████░░ 80% |
 | 🎮 游戏手速 | ███████░░░ 70% |
 | 💻 代码战斗力 | ██████░░░░ 60% |
-| 🧋 奶茶 / 咖啡依赖 | █████████░ 90% |
 | 🐛 写 Bug 速度 | ██████████ 100% |
 | 🔧 修 Bug 速度 | ████░░░░░░ 40% |
 | 🔥 想变强的决心 | ██████████ 100% |
@@ -104,23 +105,24 @@
 
 <h2 align="center">📊 GitHub Stats</h2>
 
+<!-- ✨ 数据卡片统一用运动风配色：底 #0E1116 / 主色橙 #FF5E1A / 琥珀 #FFC53D / 电光青 #29E0FF -->
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=zcs44944&show_icons=true&theme=radical&hide_border=true&locale=cn&rank_icon=github" alt="GitHub stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=zcs44944&show_icons=true&hide_border=true&locale=cn&rank_icon=github&title_color=FF5E1A&icon_color=FFC53D&text_color=E6F1F5&bg_color=0E1116" alt="GitHub stats" />
 </p>
 
 <p align="center">
-  <img height="180em" src="https://streak-stats.demolab.com?user=zcs44944&background=141321&border=2B2440&stroke=2B2440&ring=FE428E&fire=F8D847&currStreakNum=A9FEF7&currStreakLabel=FE428E&sideNums=A9FEF7&sideLabels=A9FEF7&dates=8A7F9E&title=A9FEF7&locale=zh" alt="GitHub streak" />
+  <img height="180em" src="https://streak-stats.demolab.com?user=zcs44944&background=0E1116&border=1F2A33&stroke=1F2A33&ring=FF5E1A&fire=FFC53D&currStreakNum=29E0FF&currStreakLabel=FF5E1A&sideNums=29E0FF&sideLabels=29E0FF&dates=7C8B99&title=29E0FF&locale=zh" alt="GitHub streak" />
 </p>
 
 <!-- ✨ 常用语言占比：等有了公开仓库后再取消下面这段的注释（去掉两边的箭头符号） -->
 <!--
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zcs44944&layout=compact&theme=radical&hide_border=true&locale=cn&langs_count=8" alt="Top langs" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zcs44944&layout=compact&hide_border=true&locale=cn&langs_count=8&title_color=FF5E1A&text_color=E6F1F5&bg_color=0E1116" alt="Top langs" />
 </p>
 -->
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=zcs44944&theme=radical&column=6&margin-w=8&margin-h=8" alt="GitHub trophies" />
+  <img src="https://github-trophies.vercel.app/?username=zcs44944&theme=juicyfresh&column=6&margin-w=8&margin-h=8" alt="GitHub trophies" />
 </p>
 
 <h2 align="center">🚀 Projects</h2>
@@ -153,13 +155,13 @@
 <!-- ✨ 想加微信 / 博客 / CSDN / 掘金 / B站，照下面格式复制一行改文字和链接即可 -->
 <p align="center">
   <a href="mailto:2459884069@qq.com">
-    <img src="https://img.shields.io/badge/QQ%E9%82%AE%E7%AE%B1-2459884069%40qq.com-fe428e?style=for-the-badge&logo=gmail&logoColor=white&labelColor=141321" alt="email" />
+    <img src="https://img.shields.io/badge/QQ%E9%82%AE%E7%AE%B1-2459884069%40qq.com-ff5e1a?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0e1116" alt="email" />
   </a>
   <a href="https://github.com/zcs44944">
-    <img src="https://img.shields.io/badge/GitHub-zcs44944-9d7bea?style=for-the-badge&logo=github&logoColor=white&labelColor=141321" alt="github" />
+    <img src="https://img.shields.io/badge/GitHub-zcs44944-0ea5e9?style=for-the-badge&logo=github&logoColor=white&labelColor=0e1116" alt="github" />
   </a>
   <a href="https://github.com/zcs44944/zcs44944/issues">
-    <img src="https://img.shields.io/badge/%E7%95%99%E8%A8%80-Issues-2ec4b6?style=for-the-badge&logo=github&logoColor=white&labelColor=141321" alt="issues" />
+    <img src="https://img.shields.io/badge/%E7%95%99%E8%A8%80-Issues-16a34a?style=for-the-badge&logo=github&logoColor=white&labelColor=0e1116" alt="issues" />
   </a>
 </p>
 
@@ -167,7 +169,7 @@
   <i>⭐ 既然都看到这儿了，不如点个 Star 再走呗～</i>
 </p>
 
-<h3 align="center">✨ Thanks for visiting! ✨</h3>
+<h3 align="center">⚡ Thanks for visiting! ⚡</h3>
 
 <!-- ✨ 底部波浪 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FE428E,50:A9FEF7,100:F8D847&height=110&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5E1A,50:FFC53D,100:29E0FF&height=110&section=footer" width="100%" alt="footer" />
