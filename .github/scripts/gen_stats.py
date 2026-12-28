@@ -66,7 +66,7 @@ for idx, (icon, label, value) in enumerate(rows):
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{html.escape(OWNER)} GitHub stats">
   <rect width="{W}" height="{H}" rx="12" fill="#0E1116"/>
   <rect x="0.75" y="0.75" width="{W-1.5}" height="{H-1.5}" rx="11.25" fill="none" stroke="#1F2A33" stroke-width="1.5"/>
-  <text x="26" y="34" font-size="18" font-weight="700" fill="#FF5E1A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">{html.escape(OWNER)}'s GitHub Stats</text>
+  <text x="26" y="34" font-size="18" font-weight="700" fill="#FF5E1A" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">安城's GitHub Stats</text>
   <line x1="26" y1="44" x2="434" y2="44" stroke="#1F2A33" stroke-width="1"/>
   {''.join(items)}
   <rect x="0" y="{H-4}" width="{W}" height="4" rx="2" fill="#FF5E1A" opacity="0.75"/>
