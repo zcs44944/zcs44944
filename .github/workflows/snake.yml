@@ -56,21 +56,24 @@ jobs:
           set -e
           test -s dist/github-contribution-grid-snake-dark.svg
           test -s dist/github-stats.svg
-          cp -r dist /tmp/profile-dist
+          # 先把生成物备份到仓库外，避免切换分支时与未跟踪的 dist/ 冲突
+          rm -rf /tmp/profile-dist
+          mkdir -p /tmp/profile-dist
+          cp -r dist/. /tmp/profile-dist/
           git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          git fetch origin output:output || true
-          if git show-ref --verify --quiet refs/heads/output; then
-            # 本次奖杯墙抓取失败时，沿用 output 分支上的旧图，避免破图
-            if [ ! -s /tmp/profile-dist/github-trophies.svg ] && [ -f github-trophies.svg ]; then
-              cp github-trophies.svg /tmp/profile-dist/
+          # 本次奖杯墙抓取失败时，沿用 output 分支上的旧图，避免破图
+          if [ ! -s /tmp/profile-dist/github-trophies.svg ]; then
+            git fetch -q origin output || true
+            if git cat-file -e origin/output:github-trophies.svg 2>/dev/null; then
+              git show origin/output:github-trophies.svg > /tmp/profile-dist/github-trophies.svg
             fi
-            git checkout -q -B output origin/output
-          else
-            git checkout -q --orphan output
           fi
-          git rm -rfq . || true
+          # 用孤儿分支重建 output 内容，彻底绕开 checkout 覆盖未跟踪文件的报错
+          git checkout -q --orphan output-tmp
+          git rm -rfq --cached . || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
           cp -r /tmp/profile-dist/. .
           git add -A
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-            commit -q -m "chore: update profile cards" || true
-          git push -f -q origin output
+            commit -q -m "chore: update profile cards"
+          git push -f -q origin HEAD:output
