@@ -50,10 +50,27 @@ jobs:
           ls -lh dist
 
       - name: Push generated SVGs to the output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-          keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          test -s dist/github-contribution-grid-snake-dark.svg
+          test -s dist/github-stats.svg
+          cp -r dist /tmp/profile-dist
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch origin output:output || true
+          if git show-ref --verify --quiet refs/heads/output; then
+            # 本次奖杯墙抓取失败时，沿用 output 分支上的旧图，避免破图
+            if [ ! -s /tmp/profile-dist/github-trophies.svg ] && [ -f github-trophies.svg ]; then
+              cp github-trophies.svg /tmp/profile-dist/
+            fi
+            git checkout -q -B output origin/output
+          else
+            git checkout -q --orphan output
+          fi
+          git rm -rfq . || true
+          cp -r /tmp/profile-dist/. .
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "chore: update profile cards" || true
+          git push -f -q origin output
