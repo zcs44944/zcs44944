@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" fill="none" role="img" aria-label="gradient wave footer">
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF5E1A"/>
+      <stop offset="0.5" stop-color="#FFC53D"/>
+      <stop offset="1" stop-color="#29E0FF"/>
+    </linearGradient>
+    <linearGradient id="waveBack" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF5E1A" stop-opacity="0.32"/>
+      <stop offset="0.5" stop-color="#FFC53D" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#29E0FF" stop-opacity="0.32"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 44 C160 78 300 10 480 44 C660 78 800 12 980 44 C1080 62 1140 56 1200 40 V110 H0 Z" fill="url(#waveBack)"/>
+  <path d="M0 62 C170 28 300 96 490 62 C680 28 820 98 1010 62 C1100 44 1150 48 1200 62 V110 H0 Z" fill="url(#waveGrad)"/>
+  <g fill="#FFFFFF" opacity="0.45" class="tw">
+    <circle cx="150" cy="54" r="2"/>
+    <circle cx="420" cy="72" r="1.6"/>
+    <circle cx="760" cy="54" r="2.2"/>
+    <circle cx="1040" cy="70" r="1.8"/>
+  </g>
+  <style>
+    .tw { animation: tw 3s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity: .15; } 50% { opacity: .7; } }
+  </style>
+</svg>

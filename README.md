@@ -144,9 +144,9 @@
 
 <h2 align="center">📊 GitHub Stats</h2>
 
-<!-- ✨ 数据卡片统一用运动风配色：底 #0E1116 / 主色橙 #FF5E1A / 琥珀 #FFC53D / 电光青 #29E0FF -->
+<!-- ✨ 数据卡片由 .github/workflows/snake.yml 每天抓取并托管在 output 分支，不依赖 vercel.app -->
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=zcs44944&show_icons=true&hide_border=true&locale=cn&rank_icon=github&title_color=FF5E1A&icon_color=FFC53D&text_color=E6F1F5&bg_color=0E1116" alt="GitHub stats" />
+  <img height="180em" src="https://raw.githubusercontent.com/zcs44944/zcs44944/output/github-stats.svg" alt="GitHub stats" />
 </p>
 
 <details>
@@ -168,7 +168,7 @@
 -->
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=zcs44944&theme=juicyfresh&column=12&margin-w=6&margin-h=8" alt="GitHub trophies" />
+  <img src="https://raw.githubusercontent.com/zcs44944/zcs44944/output/github-trophies.svg" alt="GitHub trophies" />
 </p>
 
 <!-- ⚡ 装饰分隔：心跳配速线 -->
@@ -267,5 +267,5 @@
 
 <h3 align="center">⚡ Thanks for visiting! ⚡</h3>
 
-<!-- ✨ 底部波浪 -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5E1A,50:FFC53D,100:29E0FF&height=110&section=footer" width="100%" alt="footer" />
+<!-- ✨ 底部波浪：本地自绘 assets/footer-wave.svg，零外部依赖 -->
+<img src="./assets/footer-wave.svg" width="100%" alt="footer" />

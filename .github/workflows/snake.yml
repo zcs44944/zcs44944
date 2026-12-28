@@ -1,8 +1,8 @@
-name: Generate Snake
+name: Generate Profile Cards & Snake
 
 on:
   schedule:
-    # 每天 0 点（UTC）自动更新一次贪吃蛇
+    # 每天 0 点（UTC）自动更新一次
     - cron: "0 0 * * *"
   workflow_dispatch:
   push:
@@ -26,10 +26,29 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      - name: Push github-contribution-grid-snake.svg to the output branch
+      # 由 GitHub 托管的 runner 代抓 vercel.app 上的卡片，
+      # 避免国内网络访问 *.vercel.app 超时导致主页显示破图
+      - name: Fetch GitHub stats & trophies cards
+        run: |
+          set -e
+          mkdir -p dist
+          STATS="https://github-readme-stats.vercel.app/api?username=${GITHUB_REPOSITORY_OWNER}&show_icons=true&hide_border=true&locale=cn&rank_icon=github&title_color=FF5E1A&icon_color=FFC53D&text_color=E6F1F5&bg_color=0E1116"
+          TROPHIES="https://github-trophies.vercel.app/?username=${GITHUB_REPOSITORY_OWNER}&theme=juicyfresh&column=12&margin-w=6&margin-h=8"
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 "$STATS" -o dist/github-stats.svg || true
+          curl -fsSL --retry 3 --retry-delay 3 --max-time 60 "$TROPHIES" -o dist/github-trophies.svg || true
+          for f in dist/github-stats.svg dist/github-trophies.svg; do
+            if ! grep -q "<svg" "$f" 2>/dev/null || grep -q "Something went wrong" "$f" 2>/dev/null; then
+              echo "skip invalid $f"
+              rm -f "$f"
+            fi
+          done
+          ls -lh dist
+
+      - name: Push generated SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
+          keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
