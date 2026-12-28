@@ -41,6 +41,9 @@
     <clipPath id="bibClip">
       <rect x="-78" y="-46" width="156" height="92" rx="12"/>
     </clipPath>
+    <clipPath id="cardClip">
+      <rect width="1200" height="360" rx="24"/>
+    </clipPath>
     <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="10"/>
     </filter>
@@ -58,6 +61,7 @@
     @keyframes ecg { from { stroke-dashoffset: 80; } to { stroke-dashoffset: -1420; } }
   </style>
 
+  <g clip-path="url(#cardClip)">
   <!-- 背景：夜跑赛道 -->
   <rect width="1200" height="360" fill="url(#bg)"/>
   <rect width="1200" height="360" fill="url(#diag)"/>
@@ -143,4 +147,7 @@
 
   <!-- 底部渐变装饰线 -->
   <rect x="0" y="356" width="1200" height="4" fill="url(#lineGrad)"/>
+  <!-- 柔和渐变描边：让深色横幅在浅色/深色主题下都有自然过渡 -->
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="url(#lineGrad)" stroke-opacity="0.32" stroke-width="2"/>
+  </g>
 </svg>

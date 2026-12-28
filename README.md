@@ -34,6 +34,20 @@
 
 <br clear="right" />
 
+<h3 align="center">⚡ Right Now</h3>
+
+<!-- ✨ 状态徽章：想换成真实书名 / 本月跑量，直接改下面徽章里的文字并做 URL 编码即可 -->
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%93%9A%20%E5%9C%A8%E8%AF%BB%E4%B8%AD-%E6%8A%80%E6%9C%AF%E4%B9%A6%20/%20%E9%97%B2%E4%B9%A6%E8%BD%AE%E6%8D%A2-ff5e1a?style=for-the-badge&labelColor=0e1116" alt="reading" />
+  <img src="https://img.shields.io/badge/%F0%9F%8F%83%20%E6%9C%AC%E6%9C%88%E8%B7%91%E9%87%8F-%E6%8C%81%E7%BB%AD%E5%88%B7%E6%96%B0%E4%B8%AD-16a34a?style=for-the-badge&labelColor=0e1116" alt="running" />
+  <img src="https://img.shields.io/badge/%F0%9F%92%BB%20%E5%9C%A8%E5%AD%A6-Vue%203%20%C2%B7%20Spring%20Boot-0ea5e9?style=for-the-badge&labelColor=0e1116" alt="learning" />
+  <img src="https://img.shields.io/badge/%F0%9F%92%95%20%E6%AD%A3%E5%9C%A8%E9%99%AA-%E5%B0%8F%E5%BE%90%E5%90%8C%E5%AD%A6-fe428e?style=for-the-badge&labelColor=0e1116" alt="with her" />
+</p>
+
+<p align="center">
+  <sub>⚡ 状态不定期更新，下次来可能就不一样啦～</sub>
+</p>
+
 <details>
 <summary>⚡ 点开看看我的属性面板</summary>
 
@@ -59,7 +73,7 @@
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
-<!-- ✨ 下面按「语言 / 前端 / 后端 / 工具」分组，没用过的直接删掉那一行；想加新徽章去 https://shields.io 生成同款格式 -->
+<!-- ✨ 主栈只放最常用的，其余收在下面折叠区；想加新徽章去 https://shields.io 生成同款格式 -->
 <p align="center">
   <b>💻 语言</b><br /><br />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="javascript" />
@@ -70,14 +84,33 @@
 </p>
 
 <p align="center">
-  <b>🎨 前端</b><br /><br />
+  <b>🎨 前端核心</b><br /><br />
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="vue" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="vite" />
   <img src="https://img.shields.io/badge/Pinia-FFD859?style=for-the-badge&logo=pinia&logoColor=141321" alt="pinia" />
   <img src="https://img.shields.io/badge/Element%20Plus-409EFF?style=for-the-badge&logo=element&logoColor=white" alt="element plus" />
-  <img src="https://img.shields.io/badge/Ant%20Design%20Vue-0170FE?style=for-the-badge&logo=antdesign&logoColor=white" alt="ant design vue" />
   <img src="https://img.shields.io/badge/ECharts-E43961?style=for-the-badge&logo=apacheecharts&logoColor=white" alt="echarts" />
   <img src="https://img.shields.io/badge/uni--app-2B9939?style=for-the-badge" alt="uni-app" />
+</p>
+
+<p align="center">
+  <b>⚙️ 后端 &amp; 工具</b><br /><br />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="spring boot" />
+  <img src="https://img.shields.io/badge/MyBatis--Plus-B8312E?style=for-the-badge" alt="mybatis-plus" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="mysql" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="redis" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="docker" />
+</p>
+
+<details>
+<summary>⚡ 展开看完整技术栈（可视化 / 多端 / 中间件 / IDE）</summary>
+
+<br />
+
+<p align="center">
+  <b>🎨 更多前端</b><br /><br />
+  <img src="https://img.shields.io/badge/Ant%20Design%20Vue-0170FE?style=for-the-badge&logo=antdesign&logoColor=white" alt="ant design vue" />
   <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="three.js" />
   <img src="https://img.shields.io/badge/Cesium-5B9BD5?style=for-the-badge&logo=cesium&logoColor=white" alt="cesium" />
   <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="tailwind css" />
@@ -86,31 +119,27 @@
 </p>
 
 <p align="center">
-  <b>⚙️ 后端 & 数据</b><br /><br />
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="spring boot" />
-  <img src="https://img.shields.io/badge/MyBatis--Plus-B8312E?style=for-the-badge" alt="mybatis-plus" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="mysql" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="redis" />
+  <b>⚙️ 更多后端 &amp; 中间件</b><br /><br />
   <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" alt="mqtt" />
   <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="maven" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="nginx" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="linux" />
 </p>
 
 <p align="center">
-  <b>🧰 工具</b><br /><br />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git" />
+  <b>🧰 协作 &amp; IDE</b><br /><br />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" />
   <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="gitlab" />
   <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="jenkins" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="linux" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="nginx" />
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="vscode" />
   <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="idea" />
 </p>
 
-<!-- ⚡ 插图：夜跑赛道 -->
+</details>
+
+<!-- ⚡ AI 插画：夜跑城市赛道，assets/illus-run.webp 可直接替换 -->
 <p align="center">
-  <img src="./assets/illus-run.svg" width="100%" alt="night run" />
+  <img src="./assets/illus-run.webp" width="100%" alt="night run city track" />
 </p>
 
 <h2 align="center">📊 GitHub Stats</h2>
@@ -120,11 +149,18 @@
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=zcs44944&show_icons=true&hide_border=true&locale=cn&rank_icon=github&title_color=FF5E1A&icon_color=FFC53D&text_color=E6F1F5&bg_color=0E1116" alt="GitHub stats" />
 </p>
 
+<details>
+<summary>🔥 点开查看连续贡献与打卡详情</summary>
+
+<br />
+
 <p align="center">
   <img height="180em" src="https://streak-stats.demolab.com?user=zcs44944&background=0E1116&border=1F2A33&stroke=1F2A33&ring=FF5E1A&fire=FFC53D&currStreakNum=29E0FF&currStreakLabel=FF5E1A&sideNums=29E0FF&sideLabels=29E0FF&dates=7C8B99&title=29E0FF&locale=zh" alt="GitHub streak" />
 </p>
 
-<!-- ✨ 常用语言占比：等有了公开仓库后再取消下面这段的注释（去掉两边的箭头符号） -->
+</details>
+
+<!-- ✨ 常用语言占比：等有了更多公开仓库后再取消下面这段的注释（去掉两边的箭头符号） -->
 <!--
 <p align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zcs44944&layout=compact&hide_border=true&locale=cn&langs_count=8&title_color=FF5E1A&text_color=E6F1F5&bg_color=0E1116" alt="Top langs" />
@@ -132,7 +168,7 @@
 -->
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=zcs44944&theme=juicyfresh&column=6&margin-w=8&margin-h=8" alt="GitHub trophies" />
+  <img src="https://github-trophies.vercel.app/?username=zcs44944&theme=juicyfresh&column=12&margin-w=6&margin-h=8" alt="GitHub trophies" />
 </p>
 
 <!-- ⚡ 装饰分隔：心跳配速线 -->
@@ -156,10 +192,17 @@
 
 <h3 align="center">🎒 校园练习项目（早期课程设计 / 毕设存档）</h3>
 
-<!-- ✨ 在校期间的老项目，仓库里都有完整 README 和运行步骤 -->
+<!-- ✨ 在校期间的老项目，仓库里都有完整 README 和运行步骤；按技术形态分成两组，方便按需参考 -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Java%20Web-5%20%E4%B8%AA%E8%AF%BE%E7%A8%8B%E8%AE%BE%E8%AE%A1-ff5e1a?style=for-the-badge&labelColor=0e1116" alt="java web" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-1%20%E4%B8%AA%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1-0ea5e9?style=for-the-badge&labelColor=0e1116" alt="spring boot" />
+</p>
+
 <p align="center">
   <sub>在校期间写的几个老项目，技术栈偏传统，已整理代码并补全运行说明，欢迎参考～</sub>
 </p>
+
+<h4 align="center">🧱 传统 Java Web · 课程设计（SSM / Servlet + JSP）</h4>
 
 | 🌸 项目 | ✨ 简介 | 🛠 技术栈 |
 | :---: | :--- | :---: |
@@ -168,7 +211,12 @@
 | [🏠 huji-household-ssm](https://github.com/zcs44944/huji-household-ssm) | 户籍管理系统：户籍 / 迁入 / 迁出 / 反馈 / 公告管理 | `SSM` `JSP` `MySQL` |
 | [🧋 naichadian-ssm](https://github.com/zcs44944/naichadian-ssm) | 云音韵茶线上奶茶销售管理系统（小组项目） | `SSM` `JSP` `MySQL` |
 | [🛒 shop-ssm](https://github.com/zcs44944/shop-ssm) | 奶茶饮品商城：前台购物 + 后台管理 | `SSM` `JSP` `MySQL` |
-| [🎓 travel-system-springboot](https://github.com/zcs44944/travel-system-springboot) | 基于 Spring Boot + Vue 的旅游系统（毕业设计） | `Spring Boot` `Vue` `MyBatis-Plus` |
+
+<h4 align="center">🚀 前后端分离 · 毕业设计（Spring Boot + Vue）</h4>
+
+| 🌸 项目 | ✨ 简介 | 🛠 技术栈 |
+| :---: | :--- | :---: |
+| [🎓 travel-system-springboot](https://github.com/zcs44944/travel-system-springboot) | 基于 Spring Boot + Vue 的旅游系统（毕业设计）：景点/酒店/餐厅/攻略/路线/订单/评论/收藏 | `Spring Boot` `Vue 2` `MyBatis-Plus` |
 
 <h2 align="center">🐍 Contribution Snake</h2>
 
